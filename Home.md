@@ -2,16 +2,17 @@ Welcome to the RH236 wiki!
 
 # ENV
 ## 1. Topology
-* KVM node1-node5
-* KVM client(monitor)
+* KVM servera-servere
+* KVM manager
+* KVM workstation
 ## 2. Function
-* node1-node4(storage cluster)
-* node5(disaster recovery )
-* client(monitor/nagios)
-* client
+* storage cluster: servera-serverd
+* disaster recovery: servere
+* monitor(nagios): manager
+* client: workstation
 ## 3. Disk
 * node1-node5: vda(vda1,vda2 exists)
-* node1-node2：and sda exists
+* node1-node2：sda exists
 
 # EXAM
 ## 1 . Configure a Red Hat Storage cluster
