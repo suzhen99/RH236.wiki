@@ -95,7 +95,7 @@ Welcome to the RH236 wiki!
 > ### Configure the system `workstation.lab.example.com` to mount your cluster volumes according to these requirements:
 > * `testvol` should be mounted as an `gluster` native filesystem under `/test`
 > * `secvol` should be mounted as an `NFS` filesystem under `/secure`
-> * `prodvol` should be mount as an `glusterfs` native filesystem under `/prodution`
+> * `prodvol` should be mount as an `glusterfs` native filesystem under `/production`
 > * all mounts should persist across system `reboot`
 
 ## 10.Configure storage limits
